@@ -1,0 +1,23 @@
+{
+  "name": "aoc2026",
+  "version": "1.0.0",
+  "description": "Advent of Code 2026 in TypeScript",
+  "type": "module",
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "run": "node scripts/run.mjs",
+    "dev": "node scripts/run.mjs --dev",
+    "new": "node scripts/new-day.mjs"
+  },
+  "keywords": [
+    "advent-of-code",
+    "typescript"
+  ],
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^26.6.11",
+    "tsx": "^4.23.15",
+    "typescript": "^7.0.2"
+  }
+}
